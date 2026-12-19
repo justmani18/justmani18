@@ -55,13 +55,3 @@ I'm Mani, a Python programmer interested in Artificial Intelligence and building
 
 Currently building and preparing projects for publication.
 
-## GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=justmani11&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=justmani11&layout=compact&hide_border=true&theme=default)
-
-</div>
-
