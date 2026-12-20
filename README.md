@@ -7,8 +7,6 @@
 
 Building intelligent systems through code, research, and experimentation.
 
-[GitHub](https://github.com/justmani18)
-
 </div>
 
 ---
@@ -54,4 +52,6 @@ I'm Mani, a Python programmer interested in Artificial Intelligence and building
 ## Featured Projects
 
 Currently building and preparing projects for publication.
+
+[GitHub](https://github.com/justmani18)
 
