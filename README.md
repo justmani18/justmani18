@@ -48,9 +48,6 @@ I'm Mani, a Python programmer interested in Artificial Intelligence and building
 - Deep Learning fundamentals
 - AI system architecture
 
-## Featured Projects
-
-Currently building and preparing projects for publication.
 
 [GitHub](https://github.com/justmani18)
 
